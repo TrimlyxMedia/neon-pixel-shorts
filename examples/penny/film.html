@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>One penny, doubled every day</title>
+<link rel="icon" href="data:,">
+<body style="margin:0;background:#000">
+<script src="engine/start.js"></script>
+<script src="timeline.js"></script>
+<script type="module">
+  import { drive } from './engine/drive.js';
+  const { render } = await import('./film.js');
+  await drive(render, TIMELINE);
+</script>
+</body>
+</html>
